@@ -3,3 +3,7 @@ allowBuilds:
   sharp: true
   unrs-resolver: true
   workerd: true
+overrides:
+  'happy-dom': '^21.0.4'
+  'dompurify': '^3.5.0'
+  'postcss-selector-parser@<6.1.6': '^6.1.6'

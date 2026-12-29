@@ -2,6 +2,8 @@
 
 This template is in **BETA**.
 
+> **About this copy:** it is the starting point for bringing ERPNext features to Payload. So far the code is the template with the Postgres adapter; the plan is in [CREATION-PLAN.md](CREATION-PLAN.md). You need Node.js 24 (see `.nvmrc`), pnpm and a Postgres database, set as `DATABASE_URL` in `.env`.
+
 This is the official [Payload Ecommerce Template](https://github.com/payloadcms/payload/blob/3.x/templates/ecommerce). This repo includes a fully-working backend, enterprise-grade admin panel, and a beautifully designed, production-ready ecommerce website.
 
 This template is right for you if you are working on building an ecommerce project or shop with Payload.
@@ -36,11 +38,11 @@ To spin up this example locally, follow these steps:
 
 If you have not done so already, you need to have standalone copy of this repo on your machine. If you've already cloned this repo, skip to [Development](#development).
 
-Use the `create-payload-app` CLI to clone this template directly to your machine:
-
 ```bash
-pnpx create-payload-app my-project -t ecommerce
+git clone https://github.com/Ashutosh-Neupane/payload-ecommerce-template.git my-project
 ```
+
+For a fresh copy of the original template, use `pnpx create-payload-app my-project -t ecommerce`.
 
 ### Development
 
